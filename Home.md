@@ -56,5 +56,10 @@ We are using 4 different types of micro controllers and miniature computers.
 * The [Raspberry Pi](https://www.raspberrypi.org/) version 3 and zero(W).
 * The ARM [Mbed](https://account.mbed.com)
 * [Micropython](https://micropython.org/) micro controller.
+* [Espressif ESP board](https://www.espressif.com/en/products/hardware/esp32/overview) and derivatives.
+
+## Also Rans
+
+I'm interested in looking at the Espruino and have one with WiFi on board for testing with.
 
  
